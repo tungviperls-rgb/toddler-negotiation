@@ -4,9 +4,13 @@
 
 # Toddler's One-Line Negotiation
 
-A tiny program that writes one funny line a toddler says while negotiating
-vegetables with a parent — a conditional bargain, delivered with total
-toddler seriousness — to `entry.txt`, within the 120-character gate.
+One line, at most 120 characters, spoken by a toddler negotiating bedtime
+with a parent. Instead of begging for five more minutes, this toddler takes
+over the tuck-in, borrows the parent's own "if you're good" bargain, and
+grants the five minutes from the other side of the bed.
+
+`main.py` writes the line to `/output/entry.txt`. It uses only the Python
+standard library and always writes the same text.
 
 ## Run it
 
@@ -14,7 +18,4 @@ toddler seriousness — to `entry.txt`, within the 120-character gate.
 python3 main.py
 ```
 
-Writes `entry.txt` into `$MAKEFUN_OUTPUT_DIR` (fallback `./output/`) and
-prints the line to stdout.
-
-Competition: https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65
+Entered on [make.fun](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65) — Toddler's One-Line Negotiation.
