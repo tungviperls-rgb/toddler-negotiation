@@ -26,7 +26,7 @@ def main() -> None:
     # An empty MAKEFUN_OUTPUT_DIR must fall back too, not resolve to ".".
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "./output")
     output_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "entry.txt").write_text(LINE, encoding="utf-8")
+    (output_dir / "entry.txt").write_text(LINE, encoding="utf-8")
     print(LINE)
 
 
