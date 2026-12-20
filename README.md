@@ -4,8 +4,8 @@
 
 # Toddler's One-Line Negotiation
 
-A tiny program that writes one funny line a toddler says while negotiating vegetables
-with a parent — a conditional bargain, delivered with total
+A tiny program that writes one funny line a toddler says while negotiating
+vegetables with a parent — a conditional bargain, delivered with total
 toddler seriousness — to `entry.txt`, within the 120-character gate.
 
 ## Run it
